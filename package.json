@@ -1,0 +1,34 @@
+{
+  "name": "js-regex-validator",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Seba69xxx/js-regex-validator#readme",
+  "bugs": {
+    "url": "https://github.com/Seba69xxx/js-regex-validator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Seba69xxx/js-regex-validator.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+  "build": "webpack --mode production",
+  "test": "jest --coverage",
+  "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "jest": "^30.2.0",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
